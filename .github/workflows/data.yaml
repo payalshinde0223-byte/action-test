@@ -1,0 +1,13 @@
+name: data workflow
+
+on: 
+  push:
+
+jobs:
+  test-job: 
+    runs-on: ubuntu-latest
+
+    steps: 
+       - name: test message
+         run: echo "testing hello world"
+
